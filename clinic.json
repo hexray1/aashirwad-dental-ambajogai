@@ -1,0 +1,207 @@
+{
+ "slug": "aashirwad-dental-ambajogai",
+ "name": "Aashirwad Dental Clinic & Orthodontic Care",
+ "short_name": "Aashirwad Dental",
+ "brand_mark": "A",
+ "tagline": "Dental Clinic & Orthodontic Care · Ambajogai",
+ "city": "Ambajogai",
+ "area": "Morewadi, Prashant Nagar",
+ "state": "Maharashtra",
+ "pincode": "431515",
+ "address": "Meenatai Thakrey Chowk, Morewadi, Prashant Nagar, Ambajogai, Maharashtra 431515",
+ "landmark": "At Meenatai Thakrey Chowk, Morewadi.",
+ "phone_display": "077569 47190",
+ "phone_tel": "+917756947190",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 566,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Aashirwad+Dental+Clinic+Ambajogai",
+ "maps_embed": null,
+ "site_url": "https://aashirwad-dental-ambajogai.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 3:00 PM, 5:00 – 8:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–3 PM & 5–8 PM · Sun Closed",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "2": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "3": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "4": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "5": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "6": [
+   [
+    10,
+    15
+   ],
+   [
+    17,
+    20
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Uday Soni",
+  "role": "Chief Dental Surgeon",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Uday Soni leads Aashirwad Dental Clinic & Orthodontic Care at Meenatai Thakrey Chowk, Ambajogai. Public doctor listings record his BDS qualification and around 16 years of dental practice in Ambajogai.",
+   "Patients in public reviews repeatedly mention his kind, caring approach, quick service and minimal waiting time. Orthodontic care and denture treatment are among the services the clinic publicly showcases."
+  ],
+  "focus": [
+   "Orthodontic Care",
+   "Dentures",
+   "General Dentistry"
+  ]
+ },
+ "languages": [
+  "Marathi",
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "braces-aligners",
+  "dentures"
+ ],
+ "facilities": [],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#b4232f",
+  "accent_d": "#8f1b25",
+  "accent_soft": "#f9e7e8",
+  "ink": "#2b0d10",
+  "ink_2": "#40161b",
+  "glow": "rgba(180,35,47,.22)"
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "Where exactly is Aashirwad Dental Clinic in Ambajogai?",
+   "The clinic is at Meenatai Thakrey Chowk, Morewadi, Prashant Nagar, Ambajogai, Maharashtra 431515. Tap Get Directions for navigation."
+  ],
+  [
+   "Is the clinic open on Sunday?",
+   "No. Listed hours are Monday to Saturday, 10 AM–3 PM and 5–8 PM, with Sunday closed. Call 077569 47190 to confirm holiday hours."
+  ],
+  [
+   "Does the clinic provide orthodontic treatment?",
+   "Yes — orthodontic care is part of the clinic's name and public listing. Call to discuss braces options and suitability for your case."
+  ],
+  [
+   "Who is the doctor at Aashirwad Dental Clinic?",
+   "Dr. Uday Soni, BDS, leads the clinic. Public listings record around 16 years of practice in Ambajogai."
+  ],
+  [
+   "Are dentures available at the clinic?",
+   "The clinic publicly showcases denture treatment for patients with missing teeth. Call 077569 47190 to book a denture consultation and confirm current options and cost."
+  ]
+ ],
+ "copy": {
+  "hero_lines": [
+   "Trusted dental care in *Ambajogai*",
+   "with a gentle, unhurried hand"
+  ],
+  "hero_sub": "Aashirwad Dental Clinic & Orthodontic Care at Meenatai Thakrey Chowk combines orthodontic care, dentures and everyday dentistry — explained clearly, treated gently, and rated 5.0 by hundreds of patients.",
+  "why_intro": "Why patients across Ambajogai choose Aashirwad for their family's dental care.",
+  "why_points": [
+   [
+    "Orthodontics in-house",
+    "Braces and alignment care are core to the clinic, not an afterthought — planned around your bite, age and lifestyle."
+   ],
+   [
+    "Known for kind care",
+    "Public reviews praise Dr. Soni's sweet-spoken, caring approach and quick service with little waiting."
+   ],
+   [
+    "Dentures that restore confidence",
+    "The clinic showcases denture work that helps patients eat, speak and smile comfortably again."
+   ],
+   [
+    "Easy central location",
+    "Right at Meenatai Thakrey Chowk in Morewadi — simple to reach from anywhere in Ambajogai."
+   ]
+  ],
+  "about_intro": "A neighbourhood clinic with a specialist's focus on straightening and restoring smiles.",
+  "about_paras": [
+   "Aashirwad Dental Clinic & Orthodontic Care serves Ambajogai from Meenatai Thakrey Chowk, Morewadi. The clinic pairs everyday family dentistry with a clear orthodontic focus, so crooked teeth, gaps and bite problems are assessed properly before any treatment is suggested.",
+   "Dr. Uday Soni (BDS) brings around 16 years of practice in Ambajogai, and patient reviews consistently describe kind communication, quick service and treatment without unnecessary waiting. From dentures for missing teeth to braces for teenagers and adults, the emphasis stays the same: explain first, treat gently, and keep costs transparent — confirm on call."
+  ],
+  "doctor_intro": "Dr. Uday Soni is known in Ambajogai for kind, sweet-spoken care and quick, no-wait service.",
+  "journey_intro": "From your first call to your final review, every step is explained in simple words.",
+  "reviews_intro": "A 5.0 rating across 566 Justdial ratings reflects years of consistent, caring treatment in Ambajogai.",
+  "location_note": "Find us at Meenatai Thakrey Chowk, Morewadi, Prashant Nagar — call 077569 47190 if you need help locating the clinic.",
+  "footer_about": "Aashirwad Dental Clinic & Orthodontic Care, Ambajogai — orthodontics, dentures and gentle family dentistry by Dr. Uday Soni.",
+  "cta_title": "Ready for a straighter, healthier smile?",
+  "cta_sub": "Call Aashirwad Dental Clinic in Ambajogai to book your consultation.",
+  "seo_title": "Aashirwad Dental Clinic & Orthodontic Care, Ambajogai — Braces, Dentures & Family Dentistry",
+  "seo_desc": "Aashirwad Dental Clinic & Orthodontic Care at Meenatai Thakrey Chowk, Ambajogai. Dr. Uday Soni BDS, 5.0 rated (566 ratings). Orthodontics, dentures and gentle dentistry. Call 077569 47190."
+ },
+ "images": {
+  "hero": "3845125.jpg",
+  "about": "3845189.jpg",
+  "doctor": "3845548.jpg",
+  "gallery": [
+   "3845624.jpg",
+   "3845625.jpg",
+   "3845736.jpg",
+   "3845763.jpg",
+   "3845806.jpg",
+   "3881313.jpg",
+   "3881353.jpg",
+   "3884093.jpg"
+  ]
+ }
+}
